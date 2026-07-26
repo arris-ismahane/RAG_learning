@@ -1,4 +1,4 @@
-# RAG Playground
+# PDF RAG Assistant
 
 A small retrieval-augmented generation project. Drop some PDFs in `documents/`, ask a question, and it answers using only what's actually in those files.
 
