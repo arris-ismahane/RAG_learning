@@ -1,6 +1,6 @@
 # PDF RAG Assistant
 
-A small retrieval-augmented generation project. Drop some PDFs in `documents/`, ask a question, and it answers using only what's actually in those files.
+Retrieval-augmented generation (RAG) pipeline for question-answering over PDFs, with local embeddings and an LLM.
 
 ## How it works
 
